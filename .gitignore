@@ -1,0 +1,17 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Temporales
+*.tmp
+*.bak
+*.swp
+~$*
+
+# diagrams.net backups/autosaves
+*.drawio.bkp
+*.drawio.tmp
+
+# IDE local
+.vscode/
+.idea/
